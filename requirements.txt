@@ -1,0 +1,7 @@
+azure-ai-voicelive[aiohttp]
+sounddevice
+python-dotenv
+azure-identity
+azure-core
+numpy
+websockets
